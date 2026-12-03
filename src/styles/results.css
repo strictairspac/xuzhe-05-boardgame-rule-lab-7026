@@ -27,3 +27,9 @@
 .scenario { display: grid; gap: 2px; text-align: left; padding: 9px 11px; border: 1px solid var(--line); color: var(--fg); background: var(--panel); }
 .scenario[aria-pressed=true] { background: var(--panel-strong); border-color: var(--accent); }
 .scenario small { font-size: 12px; }
+.field-note { font-size: 12px; margin-top: 10px; }
+.verify-result { margin-top: 15px; padding: 14px; border: 1px solid var(--line); background: var(--bg); }
+.verify-problems, .verify-notes { padding-left: 18px; margin: 10px 0 0; font-size: 13px; color: var(--warn); }
+.verify-notes { color: var(--muted); }
+.verify-result .recomputed { margin-top: 12px; }
+.legacy-note { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; }
